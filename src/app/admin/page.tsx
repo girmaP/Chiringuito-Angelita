@@ -1,0 +1,4 @@
+import Link from 'next/link';
+import { AdminShell } from '@/components/AdminShell';
+import { DashboardAdmin } from '@/components/AdminData';
+export default function Admin(){return <AdminShell title="Resumen operativo" description="Solo muestra información útil para trabajar: reservas, consultas, opiniones, carta y menú."><DashboardAdmin/><div style={{height:24}}/><div className="admin-card"><h2 className="serif">Acciones habituales</h2><p className="lead">Accesos directos a las tareas que aportan valor real al restaurante.</p><div className="quick-admin"><Link href="/admin/reservas">Gestionar reservas</Link><Link href="/admin/mensajes">Responder mensajes y opiniones</Link><Link href="/admin/carta">Actualizar carta</Link><Link href="/admin/menu-dia">Editar menú del día</Link><Link href="/admin/ajustes">Cambiar horarios y contacto</Link></div></div></AdminShell>}

@@ -1,0 +1,2 @@
+import { allergens, AllergenKey } from '@/data/content';
+export function AllergenIcons({items}:{items:AllergenKey[]}){if(!items.length)return <p className="small">Sin alérgenos declarados. Consulta siempre en sala por trazas.</p>;return <div className="allergen-row">{items.map(k=>{const a=allergens.find(x=>x.key===k);return <span className="allergen" title={a?.label} key={k}><b>{a?.icon}</b>{a?.label}</span>})}</div>}
